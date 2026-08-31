@@ -1,0 +1,16 @@
+# Secretos locales de MCP (usa .cursor/mcp.json.example como plantilla)
+.cursor/mcp.json
+
+# Dependencias y builds
+node_modules/
+dist/
+backend/data/*.db
+
+# Imágenes generadas en runtime
+backend/data/images/
+
+# Entorno
+.env
+.env.*
+!.env.example
+*.log

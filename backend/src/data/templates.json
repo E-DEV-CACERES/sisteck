@@ -1,0 +1,122 @@
+[
+  {
+    "id": "tpl-promocion-1",
+    "type": "promocion",
+    "name": "Promoción de Servicios",
+    "description": "Destaca los servicios tecnológicos de Sistek Honduras",
+    "examples": [
+      "🚀 ¿Tu empresa necesita infraestructura tecnológica confiable? En Sistek Honduras ofrecemos soluciones de redes, servidores y soporte técnico 24/7. Llevamos la tecnología al siguiente nivel para tu negocio.",
+      "💼 Transformamos la manera en que las empresas hondureñas gestionan su tecnología. Desde consultoría IT hasta implementación de sistemas empresariales, Sistek Honduras es tu aliado tecnológico.",
+      "⚡ ¿Cansado de fallas en tu red? Nuestro equipo de expertos en Sistek Honduras garantiza conectividad estable y segura para tu empresa. Agenda una evaluación gratuita hoy."
+    ],
+    "suggestedHashtags": ["#SistekHonduras", "#TecnologiaHN", "#ServiciosIT", "#EmpresasHonduras", "#InfraestructuraTI"],
+    "bestTime": "Martes a Jueves, 9:00 AM - 11:00 AM",
+    "cta": "Contáctanos para una consulta gratuita",
+    "tone": "Profesional y orientado a soluciones"
+  },
+  {
+    "id": "tpl-tip-1",
+    "type": "tip",
+    "name": "Tip Tecnológico",
+    "description": "Consejos útiles de tecnología para empresas",
+    "examples": [
+      "💡 Tip del día: Actualiza tus contraseñas cada 90 días y usa un gestor de contraseñas. La ciberseguridad empieza con hábitos simples. ¿Necesitas ayuda? Sistek Honduras te asesora.",
+      "🔒 ¿Sabías que el 60% de las brechas de seguridad ocurren por contraseñas débiles? Activa la autenticación de dos factores (2FA) en todas tus cuentas empresariales hoy mismo.",
+      "📱 Tip: Haz respaldos automáticos de tus datos críticos al menos una vez por semana. Un disco duro puede fallar en cualquier momento. Protege tu información con Sistek Honduras."
+    ],
+    "suggestedHashtags": ["#TipTecnologico", "#SistekHonduras", "#Ciberseguridad", "#TecnologiaHN", "#ConsejosIT"],
+    "bestTime": "Lunes a Viernes, 8:00 AM - 9:00 AM",
+    "cta": "Síguenos para más tips tecnológicos",
+    "tone": "Educativo y accesible"
+  },
+  {
+    "id": "tpl-anuncio-1",
+    "type": "anuncio",
+    "name": "Anuncio de Producto/Novedad",
+    "description": "Comunica lanzamientos y novedades de Sistek",
+    "examples": [
+      "🎉 ¡Gran noticia! Sistek Honduras lanza su nuevo servicio de monitoreo de redes en tiempo real. Mantén tu infraestructura bajo control 24/7 con alertas instantáneas.",
+      "📢 Presentamos nuestra nueva línea de servicios en la nube para PYMEs hondureñas. Migración segura, escalable y con soporte local. El futuro de tu empresa está en la nube.",
+      "✨ Novedad: Ahora ofrecemos auditorías de ciberseguridad para empresas de todos los tamaños. Protege tu negocio antes de que sea demasiado tarde."
+    ],
+    "suggestedHashtags": ["#SistekHonduras", "#Novedad", "#TecnologiaHN", "#Innovacion", "#ServiciosCloud"],
+    "bestTime": "Martes o Miércoles, 10:00 AM - 12:00 PM",
+    "cta": "Descubre más en nuestro sitio web",
+    "tone": "Entusiasta y profesional"
+  },
+  {
+    "id": "tpl-testimonio-1",
+    "type": "testimonio",
+    "name": "Testimonio de Cliente",
+    "description": "Comparte experiencias positivas de clientes",
+    "examples": [
+      "⭐ \"Sistek Honduras transformó nuestra infraestructura de red. Pasamos de tener caídas constantes a un 99.9% de uptime.\" — María G., Directora de Operaciones, Empresa Textil SPS.",
+      "💬 \"El soporte técnico de Sistek es excepcional. Responden en minutos y siempre encuentran la solución.\" — Carlos R., Gerente IT, Distribuidora del Norte.",
+      "🌟 \"Gracias a Sistek Honduras, nuestra empresa migró a la nube sin interrupciones. El proceso fue impecable.\" — Ana L., CEO, Startup Tegucigalpa."
+    ],
+    "suggestedHashtags": ["#TestimonioCliente", "#SistekHonduras", "#ClientesFelices", "#TecnologiaHN", "#Confianza"],
+    "bestTime": "Jueves o Viernes, 2:00 PM - 4:00 PM",
+    "cta": "¿Quieres ser nuestro próximo caso de éxito? Contáctanos",
+    "tone": "Auténtico y cercano"
+  },
+  {
+    "id": "tpl-detras-1",
+    "type": "detras_camaras",
+    "name": "Detrás de Cámaras / Equipo",
+    "description": "Muestra el lado humano del equipo Sistek",
+    "examples": [
+      "👥 Detrás de cada solución tecnológica hay un equipo apasionado. Conoce a nuestros ingenieros de Sistek Honduras trabajando en la implementación de un nuevo data center.",
+      "☕ Lunes de equipo en Sistek Honduras: planificando las mejores soluciones para nuestros clientes. La tecnología es nuestra pasión, tu éxito es nuestra meta.",
+      "🔧 Nuestro equipo de soporte técnico en acción, resolviendo incidencias críticas para mantener tu negocio funcionando sin interrupciones. ¡Así trabajamos en Sistek!"
+    ],
+    "suggestedHashtags": ["#DetrasDeCamaras", "#EquipoSistek", "#SistekHonduras", "#CulturaEmpresarial", "#TecnologiaHN"],
+    "bestTime": "Viernes, 11:00 AM - 1:00 PM",
+    "cta": "Conoce más sobre nuestro equipo",
+    "tone": "Cercano y humano"
+  },
+  {
+    "id": "tpl-oferta-1",
+    "type": "oferta",
+    "name": "Oferta Especial",
+    "description": "Promociones y descuentos limitados",
+    "examples": [
+      "🔥 ¡Oferta especial! 20% de descuento en auditorías de ciberseguridad durante este mes. Protege tu empresa antes de que sea tarde. Cupos limitados.",
+      "💰 Promoción exclusiva: Migración a la nube con 3 meses de soporte gratuito. Solo para las primeras 10 empresas que se inscriban este mes.",
+      "🎁 Este mes: Consultoría IT gratuita de 2 horas para nuevos clientes. Descubre cómo optimizar tu infraestructura tecnológica con Sistek Honduras."
+    ],
+    "suggestedHashtags": ["#OfertaEspecial", "#SistekHonduras", "#Descuento", "#TecnologiaHN", "#Promocion"],
+    "bestTime": "Lunes, 8:00 AM o Viernes, 5:00 PM",
+    "cta": "Aprovecha esta oferta — escríbenos ahora",
+    "tone": "Urgente pero profesional"
+  },
+  {
+    "id": "tpl-engagement-1",
+    "type": "engagement",
+    "name": "Pregunta para Engagement",
+    "description": "Genera interacción con preguntas a la audiencia",
+    "examples": [
+      "❓ ¿Cuál es el mayor desafío tecnológico que enfrenta tu empresa hoy? Cuéntanos en los comentarios. En Sistek Honduras tenemos soluciones para cada reto.",
+      "🤔 Pregunta del día: ¿Tu empresa ya tiene un plan de respaldo de datos? Si la respuesta es no, es hora de actuar. ¿Qué método usas para proteger tu información?",
+      "💭 ¿Sabías que el 43% de los ciberataques apuntan a pequeñas empresas? ¿Tu PYME está protegida? Comparte tu experiencia en los comentarios."
+    ],
+    "suggestedHashtags": ["#PreguntaDelDia", "#SistekHonduras", "#Engagement", "#TecnologiaHN", "#ComunidadTech"],
+    "bestTime": "Miércoles, 12:00 PM - 2:00 PM",
+    "cta": "Comenta y comparte tu experiencia",
+    "tone": "Conversacional y curioso"
+  },
+  {
+    "id": "tpl-caso-1",
+    "type": "caso_exito",
+    "name": "Caso de Éxito",
+    "description": "Historias de transformación digital con Sistek",
+    "examples": [
+      "📊 Caso de éxito: Una cadena de retail en Tegucigalpa redujo sus costos de TI en un 35% tras migrar su infraestructura con Sistek Honduras. Resultados en 90 días.",
+      "🏆 Historia de éxito: Hospital regional logró 99.99% de disponibilidad en sus sistemas críticos gracias a la implementación de redundancia con Sistek Honduras.",
+      "📈 Caso real: PYME manufacturera aumentó su productividad un 40% al digitalizar sus procesos con nuestras soluciones. De la idea a la implementación en 60 días."
+    ],
+    "suggestedHashtags": ["#CasoDeExito", "#SistekHonduras", "#TransformacionDigital", "#TecnologiaHN", "#Resultados"],
+    "bestTime": "Martes o Jueves, 3:00 PM - 5:00 PM",
+    "cta": "¿Quieres resultados similares? Agenda una consulta",
+    "tone": "Inspirador y basado en datos"
+  }
+]
